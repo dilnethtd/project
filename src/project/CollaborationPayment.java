@@ -4,6 +4,7 @@ public class CollaborationPayment {
     private String payer;
     private double cost;
     private String description;
+    BoardingMember involvedMember[];
 
     public CollaborationPayment(String payer, double cost, String description){
         this.payer = payer;
@@ -33,5 +34,9 @@ public class CollaborationPayment {
 
     public void setDescription(String description){
         this.description = description;
+    }
+
+    double costDivider(double cost, BoardingMember involvedMember[]){
+        return cost / involvedMember.length;
     }
 }
